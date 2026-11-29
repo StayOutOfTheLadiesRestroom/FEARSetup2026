@@ -30,6 +30,8 @@ An automated installer designed to simplify setting up **F.E.A.R. (2005)** with 
 - Sikkmod Mod
 - Mutilation Mod
 - True F.E.A.R. Mod
+- French Translation Patch
+- Spanish Translation Patch
 
 ## Important Notes
 
@@ -44,6 +46,8 @@ All modifications remain the property of their respective authors. FEARSetup2026
 - **Sikkmod** - https://www.moddb.com/mods/sikkmod-fear/downloads/sikkmod-v3-fear
 - **Mutilation** - https://www.moddb.com/games/fear/downloads/mutilation
 - **True F.E.A.R.** - https://www.moddb.com/mods/true-fear1
+- **French Translation Patch** - https://drive.google.com/file/d/1G_LIowNRMpksC6N1yv3MOO9rQr_Y1y78/view?usp=sharing
+- **Spanish Translation Patch** - https://www.mediafire.com/file/2ds0whewkwupmqw/F.E.A.R_mod_traducci%25C3%25B3n.rar/file
 
 Please refer to the original mod pages for their authors, documentation, permissions, and additional credits.
 
