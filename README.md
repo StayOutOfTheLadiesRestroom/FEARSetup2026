@@ -54,4 +54,4 @@ Please refer to the original mod pages for their authors, documentation, permiss
 ## Support
 
 - Favourite the repository if you find the project useful.
-- Buy me a game from my steam wishlist: https://store.steampowered.com/wishlist/id/TF29
+- Buy me a game from my steam wishlist: https://store.steampowered.com/wishlist/id/Neuropozyne
