@@ -15,10 +15,9 @@ An automated installer designed to simplify setting up **F.E.A.R. (2005)** with 
 - Custom Weapon Capacity configuration
 - Automatic Steam game detection
 - Manual game directory selection
-- Automatic installation backups and restoration support
 - Installation progress reporting
-- Single-file executable
-- Windows administrator privilege support
+- French Translation Patch
+- Spanish Translation Patch
 
 ## Requirements
 
